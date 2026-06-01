@@ -1,0 +1,1 @@
+<%@ Application Codebehind="Global.asax.cs" Inherits="BST_25_1_2.MvcApplication" Language="C#" %>
